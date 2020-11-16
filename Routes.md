@@ -1,4 +1,8 @@
-# Routes
+# New routes
+## public
+## users
+## admins only
+# Old routes
 ## public
 - `GET api/Images/{id}`: get image e.g. cover for a series
 - `GET api/Series`: get all series
